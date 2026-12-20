@@ -1,3 +1,11 @@
+# cellchatr 0.99.0
+
+* Version bump for Bioconductor submission.
+* Fixed Windows builds with Rtools45 and recent rustc by linking
+  `-lsynchronization`.
+* Vignette now runs on synthetic ligand-receptor data and no longer
+  requires CellChat; CellChat removed from `Suggests`.
+
 # cellchatr 0.1.0
 
 ## New Features

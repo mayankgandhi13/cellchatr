@@ -7,3 +7,6 @@
 ^src/Makevars\.win$
 ^LICENSE\.md$
 ^cellchatr\.BiocCheck$
+^\.Rhistory$
+^.*\.Rcheck$
+^.*\.tar\.gz$
