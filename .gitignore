@@ -4,3 +4,6 @@ src/Makevars
 src/Makevars.win
 inst/doc
 *.BiocCheck
+.Rhistory
+*.Rcheck/
+*.tar.gz
